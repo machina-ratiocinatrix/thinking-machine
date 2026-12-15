@@ -35,6 +35,7 @@ def machine(plato_text, config, **kwargs):
                                      machine_name=name)
         # Call OpenAI API via opehaina
         environ['OPENAI_API_KEY'] = api_key
+        environ['OPENAI_DEFAULT_MODEL'] = model
         try:
             from .providers import openai
         except ImportError:
